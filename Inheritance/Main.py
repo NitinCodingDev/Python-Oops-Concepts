@@ -17,3 +17,33 @@ class Manager(Employee):
 c1 = Manager("Nitin", 24)
 
 c1.praise()
+
+
+# Mutlilevel Inheritance
+
+
+class Car:
+    def Review(self):
+        print("Car Customer Review.")
+
+
+class Details(Car):
+    def __init__(self, price, brand, model, year):
+        print("Inside Details Constructor")
+        self.__price = price
+        self.brand = brand
+        self.model = model
+        self.year = year
+
+    def buy(self):
+        print("Buying a phone")
+
+
+class ElectricCars(Details):
+    pass
+
+
+car1 = ElectricCars(1000000000, "Mercedes", "S1", 2025)
+car2 = Details(10000, "Alto", "Maurati", 2024)
+
+car1.buy()
