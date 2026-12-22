@@ -35,8 +35,8 @@ This repository is my hands-on playground for mastering **Object-Oriented Progra
 | # | Topic | Key Concepts Covered | Status | Code Link |
 |:-:|:---|:---|:---:|:---:|
 | **01** | **Classes & Objects** | Blueprint vs. Instance, `__init__`, `self`, attributes & methods | ✅ Completed | [View Code](./01_Classes_and_Objects) |
-| **02** | **Encapsulation** | Public, Protected (`_`), Private (`__`), Getters/Setters, `@property` | 🔄 In Progress | [View Code](https://github.com/nitin-pandita/Python-Oops-Concepts/tree/main/Encapsulation) |
-| **03** | **Inheritance** | Single, Multilevel, Multiple, Hierarchical, `super()`, MRO | ⏳ Upcoming | [View Code](./03_Inheritance) |
+| **02** | **Encapsulation** | Public, Protected (`_`), Private (`__`), Getters/Setters, `@property` | ✅ Completed | [View Code](https://github.com/nitin-pandita/Python-Oops-Concepts/tree/main/Encapsulation) |
+| **03** | **Inheritance** | Single, Multilevel, Multiple, Hierarchical, `super()`, MRO | ✅ Completed | [View Code](./03_Inheritance) |
 | **04** | **Polymorphism** | Method Overriding, Duck Typing, Operator Overloading | ⏳ Upcoming | [View Code](./04_Polymorphism) |
 | **05** | **Abstraction** | `ABC` module, `@abstractmethod`, Interfaces | ⏳ Upcoming | [View Code](./05_Abstraction) |
 | **06** | **Dunder / Magic Methods** | `__str__`, `__repr__`, `__len__`, `__eq__`, `__add__` | ⏳ Upcoming | [View Code](./06_Magic_Methods) |
